@@ -1,6 +1,8 @@
 ## P2. Đo hộp trên trang bảng giá phòng của nhà nghỉ
 
+
 - Mức: Phân tích (nâng cao, tùy chọn)
+- Mức AI: AI-0
 - Kiến thức: bốn lớp của hộp, `padding` viết gọn, viền thiếu kiểu nét, `margin: 0 auto`, `content-box` và `border-box` (Lesson 02)
 
 **Bối cảnh.** Nhà nghỉ Mái Ngói có trang bảng giá năm loại phòng. Mỗi khối do một người viết CSS: có khối đặt `box-sizing` riêng, có khối không. Trên điện thoại trang bị kéo ngang được một đoạn, khung "Lều trong vườn" không thấy viền dù tệp có ghi `border`. Chủ nhà nghỉ muốn biết khối nào gây chuyện trước khi thêm quy tắc chung.
